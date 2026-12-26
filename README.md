@@ -1,2 +1,2 @@
 # RutheniaOS
-This is a test of an OS that is intended to eventually become a Linux distro
+This operating system, which is currently undergoing testing and could potentially become a Linux distro in the future, was developed with the help of the Mistral Medium AI
